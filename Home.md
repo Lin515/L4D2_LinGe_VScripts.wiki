@@ -2,8 +2,8 @@
 
 如果是本地客户端，直接[订阅MOD](https://steamcommunity.com/sharedfiles/filedetails/?id=2587952986)即可，这里主要讲服务器如何安装。一共有以下 3 种方式：
 
-- 上传 vpk 文件到 `left4dead2/addons` 目录  
-  我不推荐这种方式，所以我没有直接提供 vpk 文件。如果想用这种方式安装需要客户端订阅后在 `left4dead2/addons/workshop` 里找到对应的 vpk 文件再传到服务器。
+- 上传 vpk 文件到 `left4dead2/addons` 目录
+  从 [GitHub](https://github.com/Lin515/L4D2_LinGe_VScripts/tree/Release/release/vpk) 或 [Gitee](https://gitee.com/LinGe515/L4D2_LinGe_VScripts/tree/Release/release/vpk) 下载对应 vpk 文件并上传至服务器的 addons 文件夹内。
 - 下载源码安装
   1. 从 [GitHub](https://github.com/Lin515/L4D2_LinGe_VScripts) 或 [Gitee](https://gitee.com/LinGe515/L4D2_LinGe_VScripts) 下载源码文件的 zip 压缩包，国内推荐从 Gitee 下载；
   2. 将 `vscripts` 文件夹解压到 `left4dead2/scripts` 下。

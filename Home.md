@@ -12,7 +12,7 @@
   1. 安装 git  
      如果你是 Windows 系统，也没用过 git，那么可以选择使用 [GitHud Desktop](https://desktop.github.com/)，图形操作界面容易上手。
   2. Clone 仓库  
-     git：在 `left4dead2/scripts` 下执行命令 `git clone https://gitee.com/LinGe515/L4D2_LinGe_VScripts`
+     git：在 `left4dead2/scripts` 下执行命令 `git clone https://gitee.com/LinGe515/L4D2_LinGe_VScripts`  
      Github Desktop：点击 File->Clone repository->URL，第一栏填入 `https://gitee.com/LinGe515/L4D2_LinGe_VScripts`，Local path 选择到 `left4dead2/scripts`，最后点击 Clone
   3. 建立软链接  
      检查 `left4dead2/scripts` 下有没有 vscripts 文件夹，若没有则自己创建，然后执行以下命令：

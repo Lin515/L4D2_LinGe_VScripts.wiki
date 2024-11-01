@@ -2,7 +2,7 @@
 
 如果是本地客户端，直接[订阅MOD](https://steamcommunity.com/sharedfiles/filedetails/?id=2587952986)即可，这里主要讲服务器如何安装。一共有以下 3 种方式：
 
-- 上传 vpk 文件到 `left4dead2/addons` 目录
+- 上传 vpk 文件到 `left4dead2/addons` 目录  
   从 [GitHub](https://github.com/Lin515/L4D2_LinGe_VScripts/tree/Release/release/vpk) 或 [Gitee](https://gitee.com/LinGe515/L4D2_LinGe_VScripts/tree/Release/release/vpk) 下载对应 vpk 文件并上传至服务器的 addons 文件夹内。
 - 下载源码安装
   1. 从 [GitHub](https://github.com/Lin515/L4D2_LinGe_VScripts) 或 [Gitee](https://gitee.com/LinGe515/L4D2_LinGe_VScripts) 下载源码文件的 zip 压缩包，国内推荐从 Gitee 下载；
@@ -30,8 +30,8 @@
       ln -s ../L4D2_LinGe_VScripts/vscripts/director_base_addon.nut director_base_addon.nut
       ```
   4. 获取更新  
-    git： 在仓库目录 `left4dead2/scripts/L4D2_LinGe_VScripts` 执行命令 `git pull`；
-    Github Desktop：点击 Fetch origin，若有更新则按钮会变为 Pull origin，再点击一次即可。
+      git： 在仓库目录 `left4dead2/scripts/L4D2_LinGe_VScripts` 执行命令 `git pull`；
+      Github Desktop：点击 Fetch origin，若有更新则按钮会变为 Pull origin，再点击一次即可。
 
 ## Q&A
 
